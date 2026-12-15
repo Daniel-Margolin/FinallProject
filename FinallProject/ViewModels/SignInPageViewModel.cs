@@ -5,7 +5,7 @@ using System.Windows.Input;
 
 namespace FinallProject.ViewModels
 {
-    public class RegisterViewModel : ViewModelBase
+    public class SignInPageViewModel : ViewModelBase
     {
         #region Fields
 
@@ -130,24 +130,24 @@ namespace FinallProject.ViewModels
 
         #region Commands
 
-        public ICommand RegisterCommand { get; }
-        public ICommand LoginCommand { get; }
+        public ICommand SignInCommand { get; }
+        public ICommand LogInCommand { get; }
 
         #endregion
 
         #region Constructor
 
-        public RegisterViewModel()
+        public SignInPageViewModel()
         {
-            RegisterCommand = new Command(async () => await Register());
-            LoginCommand = new Command(async () => await Login());
+            SignInCommand = new Command(async () => await SignIn());
+            LogInCommand = new Command(async () => await LogIn());
         }
 
         #endregion
 
         #region Methods
 
-        private async Task Register()
+        private async Task SignIn()
         {
             UserNameError = "";
             EmailError = "";
@@ -250,7 +250,7 @@ namespace FinallProject.ViewModels
             await Application.Current.MainPage.Navigation.PopAsync();
         }
 
-        private async Task Login()
+        private async Task LogIn()
         {
             await Application.Current.MainPage.Navigation.PopAsync();
         }

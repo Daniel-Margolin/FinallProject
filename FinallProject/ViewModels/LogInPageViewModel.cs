@@ -10,6 +10,7 @@ namespace FinallProject.ViewModels
 
         private string email = string.Empty;
         private string password = string.Empty;
+
         private string emailError = string.Empty;
         private string passwordError = string.Empty;
 
@@ -61,24 +62,23 @@ namespace FinallProject.ViewModels
 
         #region Commands
 
+        public ICommand LogInCommand { get; }
         public ICommand SignInCommand { get; }
-        public ICommand RegisterCommand { get; }
-
         #endregion
 
         #region Constructor
 
         public LogInPageViewModel()
         {
-            SignInCommand = new Command(async () => await SignIn());
-            RegisterCommand = new Command(async () => await Register());
+            LogInCommand = new Command(async () => await LogIn());
+            SignInCommand = new Command(async () => await SignIn());       
         }
 
         #endregion
 
         #region Methods
 
-        private async Task SignIn()
+        private async Task LogIn()
         {
             EmailError = "";
             PasswordError = "";
@@ -118,7 +118,7 @@ namespace FinallProject.ViewModels
                 new FinallProject.Views.MuscleLibaryPage(user));
         }
 
-        private async Task Register()
+        private async Task SignIn()
         {
             await Application.Current.MainPage.Navigation.PushAsync(
                 new FinallProject.Views.SignInPage());

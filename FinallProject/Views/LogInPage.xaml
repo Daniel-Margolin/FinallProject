@@ -2,45 +2,44 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="FinallProject.Views.LogInPage"
-             Title="LogInPage">
+             Title="Log In">
+
     <ScrollView>
         <VerticalStackLayout Padding="20" Spacing="10">
 
             <Label Text="Sign In To Muscle Up"
-           Style="{StaticResource CenteredTitleLabel}"
-           Margin="0,20,0,20" />
+                   Style="{StaticResource CenteredTitleLabel}"
+                   Margin="0,20,0,20" />
 
-            <Label Text="Enter your Email:" />
+            <Label Text="Enter your email:" />
 
             <Entry Placeholder="Email"
-           Style="{StaticResource AppEntry}"
-           Text="{Binding Email, Mode=TwoWay}" />
+                   Style="{StaticResource AppEntry}"
+                   Keyboard="Email"
+                   Text="{Binding Email, Mode=TwoWay}" />
 
             <Label Text="{Binding EmailError}"
-           Style="{StaticResource ErrorLabel}" />
+                   Style="{StaticResource ErrorLabel}" />
 
             <Label Text="Enter your password:" />
 
             <Entry Placeholder="Password"
-           Style="{StaticResource AppEntry}"
-           IsPassword="True"
-           Text="{Binding Password, Mode=TwoWay}" />
+                   Style="{StaticResource AppEntry}"
+                   IsPassword="True"
+                   Text="{Binding Password, Mode=TwoWay}" />
 
             <Label Text="{Binding PasswordError}"
-           Style="{StaticResource ErrorLabel}" />
+                   Style="{StaticResource ErrorLabel}" />
 
-            <Label Text="Don't have an account? Register"
-           Style="{StaticResource LinkLabel}">
-                <Label.GestureRecognizers>
-                    <TapGestureRecognizer
-                Command="{Binding RegisterCommand}" />
-                </Label.GestureRecognizers>
-            </Label>
+            <Button Text="Log In"
+                    Style="{StaticResource AppButton}"
+                    Command="{Binding LogInCommand}" />
 
-            <Button Text="Sign In"
-            Style="{StaticResource AppButton}"
-            Command="{Binding SignInCommand}" />
+            <Button Text="Don't have an account? Sign In"
+                    Style="{StaticResource LinkButton}"
+                    Command="{Binding SignInCommand}" />
 
         </VerticalStackLayout>
     </ScrollView>
+
 </ContentPage>

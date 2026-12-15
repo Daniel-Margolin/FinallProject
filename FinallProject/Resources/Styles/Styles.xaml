@@ -381,7 +381,7 @@
             </VisualStateGroupList>
         </Setter>
     </Style>
-  
+
     <!--
     <Style TargetType="TitleBar">
         <Setter Property="MinimumHeightRequest" Value="32"/>
@@ -436,7 +436,7 @@
         <Setter Property="UnselectedTabColor" Value="{AppThemeBinding Light={StaticResource Gray200}, Dark={StaticResource Gray950}}" />
         <Setter Property="SelectedTabColor" Value="{AppThemeBinding Light={StaticResource Gray950}, Dark={StaticResource Gray200}}" />
     </Style>
-    
+
     <!-- Custom Application Styles -->
 
     <!-- ==================== LOGIN / REGISTER STYLES ==================== -->
@@ -493,6 +493,17 @@
         <Setter Property="FontSize" Value="13" />
         <Setter Property="HorizontalOptions" Value="Start" />
         <Setter Property="HorizontalTextAlignment" Value="Start" />
+    </Style>
+
+    <!-- Link Buttons -->
+    <Style TargetType="Button" x:Key="LinkButton">
+        <Setter Property="BackgroundColor" Value="Transparent" />
+        <Setter Property="TextColor" Value="#365F91" />
+        <Setter Property="FontSize" Value="13" />
+        <Setter Property="Padding" Value="0" />
+        <Setter Property="HorizontalOptions" Value="Start" />
+        <Setter Property="MinimumHeightRequest" Value="30" />
+        <Setter Property="CornerRadius" Value="0" />
     </Style>
 
 
@@ -579,4 +590,5 @@
         <Setter Property="BackgroundColor" Value="#EDF0F4" />
         <Setter Property="TextColor" Value="#465365" />
     </Style>
+
 </ResourceDictionary>

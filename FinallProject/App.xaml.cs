@@ -15,7 +15,7 @@ namespace FinallProject
 
         protected override Window CreateWindow(IActivationState? activationState)
         {
-            return new Window(new NavigationPage(new LogInPage()));
+            return new Window(new AppShell());
         }
     }
 }

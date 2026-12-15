@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="FinallProject.Views.MuscleArea"
+             Title="Muscle Area">
+
+    <ScrollView>
+        <Grid Padding="10">
+
+            <Grid WidthRequest="280"
+                  HeightRequest="659"
+                  HorizontalOptions="Center">
+
+                <!-- Body Image -->
+                <Image Source="body_back.png"
+                       Aspect="Fill"/>
+
+                <!-- Muscle Selection Areas -->
+                <Grid RowDefinitions="*,*,*,*,*,*,*,*,*,*,*,*,*,*,*,*,*,*,*,*"
+                      ColumnDefinitions="*,*,*,*,*,*,*,*,*,*">
+
+                    <!-- Back of Shoulders (Rear Delts) -->
+                    <Button Grid.Row="3" Grid.Column="1"
+                            Grid.ColumnSpan="2" Grid.RowSpan="2"
+                            CommandParameter="Rear Delt"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <Button Grid.Row="3" Grid.Column="7"
+                            Grid.ColumnSpan="2" Grid.RowSpan="2"
+                            CommandParameter="Rear Delt"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <!-- Triceps -->
+                    <Button Grid.Row="5" Grid.Column="1"
+                            Grid.ColumnSpan="2" Grid.RowSpan="2"
+                            CommandParameter="Triceps"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <Button Grid.Row="5" Grid.Column="7"
+                            Grid.ColumnSpan="2" Grid.RowSpan="2"
+                            CommandParameter="Triceps"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <!-- Lats (Side Back) -->
+                    <Button Grid.Row="4" Grid.Column="3"
+                            Grid.ColumnSpan="2" Grid.RowSpan="3"
+                            CommandParameter="Lats"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <Button Grid.Row="4" Grid.Column="5"
+                            Grid.ColumnSpan="2" Grid.RowSpan="3"
+                            CommandParameter="Lats"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <!-- Lower Back -->
+                    <Button Grid.Row="7" Grid.Column="4"
+                            Grid.ColumnSpan="2" Grid.RowSpan="1"
+                            CommandParameter="Lower Back"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <!-- Glutes -->
+                    <Button Grid.Row="8" Grid.Column="3"
+                            Grid.ColumnSpan="2" Grid.RowSpan="2"
+                            CommandParameter="Glutes"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <Button Grid.Row="8" Grid.Column="5"
+                            Grid.ColumnSpan="2" Grid.RowSpan="2"
+                            CommandParameter="Glutes"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <!-- Hamstrings -->
+                    <Button Grid.Row="10" Grid.Column="3"
+                            Grid.ColumnSpan="2" Grid.RowSpan="4"
+                            CommandParameter="Hamstrings"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <Button Grid.Row="10" Grid.Column="5"
+                            Grid.ColumnSpan="2" Grid.RowSpan="4"
+                            CommandParameter="Hamstrings"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <!-- Calves -->
+                    <Button Grid.Row="14" Grid.Column="2"
+                            Grid.ColumnSpan="2" Grid.RowSpan="4"
+                            CommandParameter="Calfs"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                    <Button Grid.Row="14" Grid.Column="6"
+                            Grid.ColumnSpan="2" Grid.RowSpan="4"
+                            CommandParameter="Calfs"
+                            Clicked="OnMuscleClicked"
+                            BackgroundColor="Transparent"
+                            BorderWidth="0" Padding="0"/>
+
+                </Grid>
+            </Grid>
+        </Grid>
+    </ScrollView>
+
+</ContentPage>

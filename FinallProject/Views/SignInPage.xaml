@@ -2,72 +2,70 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="FinallProject.Views.SignInPage"
-             Title="SignInPage">
+             Title="Sign In">
+
     <ScrollView>
         <VerticalStackLayout Padding="20" Spacing="10">
 
-            <Label Text="Welcome To MuscleUp! Create an account"
-               Style="{StaticResource CenteredTitleLabel}"
-               Margin="0,20,0,20" />
+            <Label Text="Create Your Muscle Up Account"
+                   Style="{StaticResource CenteredTitleLabel}"
+                   Margin="0,20,0,20" />
 
-            <Label Text="Enter your new username:" />
+            <Label Text="Enter your username:" />
 
             <Entry Placeholder="Username"
-               Style="{StaticResource AppEntry}"
-               Text="{Binding UserName, Mode=TwoWay}" />
+                   Style="{StaticResource AppEntry}"
+                   Text="{Binding UserName, Mode=TwoWay}" />
 
             <Label Text="{Binding UserNameError}"
-               Style="{StaticResource ErrorLabel}" />
+                   Style="{StaticResource ErrorLabel}" />
 
             <Label Text="Enter your email:" />
 
             <Entry Placeholder="Email"
-               Style="{StaticResource AppEntry}"
-               Keyboard="Email"
-               Text="{Binding Email, Mode=TwoWay}" />
+                   Style="{StaticResource AppEntry}"
+                   Keyboard="Email"
+                   Text="{Binding Email, Mode=TwoWay}" />
 
             <Label Text="{Binding EmailError}"
-               Style="{StaticResource ErrorLabel}" />
+                   Style="{StaticResource ErrorLabel}" />
 
-            <Label Text="Enter your new password:" />
+            <Label Text="Enter your password:" />
 
             <Entry Placeholder="Password"
-               Style="{StaticResource AppEntry}"
-               IsPassword="True"
-               Text="{Binding Password, Mode=TwoWay}" />
+                   Style="{StaticResource AppEntry}"
+                   IsPassword="True"
+                   Text="{Binding Password, Mode=TwoWay}" />
 
             <Label Text="{Binding PasswordError}"
-               Style="{StaticResource ErrorLabel}" />
+                   Style="{StaticResource ErrorLabel}" />
 
-            <Label Text="Confirm password:" />
+            <Label Text="Confirm your password:" />
 
             <Entry Placeholder="Confirm Password"
-               Style="{StaticResource AppEntry}"
-               IsPassword="True"
-               Text="{Binding ConfirmPassword, Mode=TwoWay}" />
+                   Style="{StaticResource AppEntry}"
+                   IsPassword="True"
+                   Text="{Binding ConfirmPassword, Mode=TwoWay}" />
 
             <Label Text="{Binding ConfirmPasswordError}"
-               Style="{StaticResource ErrorLabel}" />
+                   Style="{StaticResource ErrorLabel}" />
 
-            <Label Text="Enter your birthday:" />
+            <Label Text="Date of birth:" />
 
             <DatePicker Date="{Binding DateOfBirth, Mode=TwoWay}" />
 
             <Label Text="{Binding DateOfBirthError}"
-               Style="{StaticResource ErrorLabel}" />
+                   Style="{StaticResource ErrorLabel}" />
 
-            <Label Text="Already have an account? Log In"
-               Style="{StaticResource LinkLabel}">
-                <Label.GestureRecognizers>
-                    <TapGestureRecognizer
-                    Command="{Binding LoginCommand}" />
-                </Label.GestureRecognizers>
-            </Label>
+            <Button Text="Sign In"
+                    Style="{StaticResource AppButton}"
+                    Command="{Binding SignInCommand}" />
 
-            <Button Text="Register"
-                Style="{StaticResource AppButton}"
-                Command="{Binding RegisterCommand}" />
+            <Button Text="Already have an account? Log In"
+                    Style="{StaticResource LinkButton}"
+                    Command="{Binding LogInCommand}" />
 
         </VerticalStackLayout>
     </ScrollView>
+
 </ContentPage>

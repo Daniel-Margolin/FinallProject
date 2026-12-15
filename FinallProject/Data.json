@@ -1,0 +1,81 @@
+{
+  "users": {
+    "cDjBMWdkvSMd1yV9DTyOShbQXo33": {
+      "email": "a.a@gmail.com",
+      "username": "a.a",
+      "password": "a12345"
+    },
+    "DZBwVCNlSXQTwTPKKT5u1ITt5iR2": {
+      "email": "b.b@gmail.com",
+      "username": "b.b",
+      "password": "b12345"
+    },
+    "IuZDNxUALdf7Oa3iSIPu1MnF7aJ2": {
+      "email": "c.c@gmail.com",
+      "username": "c.c",
+      "password": "c12345"
+    }
+  },
+  "muscles": {
+    "1": {
+      "name": "Upper Chest",
+      "bodypart": "Chest"
+    },
+    "2": {
+      "name": "Middle Chest",
+      "bodypart": "Chest"
+    },
+    "3": {
+      "name": "Lower Chest",
+      "bodypart": "Chest"
+    },
+    "4": {
+      "name": "Lats",
+      "bodypart": "Back"
+    },
+    "5": {
+      "name": "Traps",
+      "bodypart": "Back"
+    },
+    "6": {
+      "name": "Lower Back",
+      "bodypart": "Back"
+    },
+    "7": {
+      "name": "Front Delt",
+      "bodypart": "Shoulders"
+    },
+    "8": {
+      "name": "Side Delt",
+      "bodypart": "Shoulders"
+    },
+    "9": {
+      "name": "Rear Delt",
+      "bodypart": "Shoulders"
+    },
+    "10": {
+      "name": "Biceps",
+      "bodypart": "Arms"
+    },
+    "11": {
+      "name": "Triceps",
+      "bodypart": "Arms"
+    },
+    "12": {
+      "name": "Forearms",
+      "bodypart": "Arms"
+    },
+    "13": {
+      "name": "Quads",
+      "bodypart": "Legs"
+    },
+    "14": {
+      "name": "Hamstrings",
+      "bodypart": "Legs"
+    },
+    "15": {
+      "name": "Calves",
+      "bodypart": "Legs"
+    }
+  }
+} 

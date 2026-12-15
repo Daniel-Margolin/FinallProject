@@ -23,7 +23,7 @@ namespace FinallProject.Services
             musclesList.Add(new Muscle { Name = "Chest", BodyPart = "Chest" });
             musclesList.Add(new Muscle { Name = "Quadriceps", BodyPart = "Legs" });
             musclesList.Add(new Muscle { Name = "Hamstrings", BodyPart = "Legs" });
-            musclesList.Add(new Muscle { Name = "Latissimus", BodyPart = "Back" });
+            musclesList.Add(new Muscle { Name = "Latissimus dorsi", BodyPart = "Back" });
 
             // Create users and assign their muscles.
 

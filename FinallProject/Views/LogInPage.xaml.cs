@@ -8,8 +8,9 @@ public partial class LogInPage : ContentPage
 
     public LogInPage()
     {
-        LogInPageViewModel vm = new LogInPageViewModel();
         InitializeComponent();
+
+        LogInPageViewModel vm = new LogInPageViewModel();
         BindingContext = vm;
     }
 
