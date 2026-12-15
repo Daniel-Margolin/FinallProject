@@ -1,19 +1,39 @@
 {
   "users": {
     "cDjBMWdkvSMd1yV9DTyOShbQXo33": {
-      "email": "a.a@gmail.com",
-      "username": "a.a",
-      "password": "a12345"
+      "weight": 70,
+      "height": 175,
+      "age": 25,
+      "workoutsperweek": 5,
+      "workoutsplit": "FullBody",
+      "workoutmuscles1": [ "1", "2", "4", "5", "7", "8", "10", "11", "13", "14" ],
+      "workoutmuscles2": null,
+      "workoutmuscles3": null
     },
     "DZBwVCNlSXQTwTPKKT5u1ITt5iR2": {
-      "email": "b.b@gmail.com",
-      "username": "b.b",
-      "password": "b12345"
+      "weight": 80,
+      "height": 180,
+      "age": 20,
+      "workoutsperweek": 6,
+      "workoutsplit": "PushPullLegs",
+      "workoutmuscles1": [ "1", "2", "4", "5", "7", "8", "10", "11", "13", "14" ],
+      "workoutmuscles2": null,
+      "workoutmuscles3": null
     },
     "IuZDNxUALdf7Oa3iSIPu1MnF7aJ2": {
-      "email": "c.c@gmail.com",
-      "username": "c.c",
-      "password": "c12345"
+      "weight": 65,
+      "height": 162,
+      "age": 14,
+      "workoutsperweek": 3,
+      "workoutsplit": "Full Body",
+      "workoutmuscles1": [ "1", "2", "4", "5", "7", "8", "10", "11", "13", "14" ],
+      "workoutmuscles2": null,
+      "workoutmuscles3": null
+    },
+    "B0x6CcE6i8RbHUVAzugG3WgLx022": {
+      "email": "d.d@gmail.com",
+      "username": "d.d",
+      "password": "d12345"
     }
   },
   "muscles": {
