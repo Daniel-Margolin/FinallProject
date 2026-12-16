@@ -3,11 +3,22 @@
     "cDjBMWdkvSMd1yV9DTyOShbQXo33": {
       "weight": 70,
       "height": 175,
-      "age": 25,
+      "age": 25, 
       "diet": "maintain",
       "workoutsperweek": 5,
       "workoutsplit": "FullBody",
-      "workoutmuscles1": [ "1", "2", "4", "5", "7", "8", "10", "11", "13", "14" ],
+      "workoutmuscles1": {
+        "1": "true",
+        "2": "true",
+        "4": "true",
+        "5": "true",
+        "7": "true",
+        "8": "true",
+        "10": "true",
+        "11": "true",
+        "13": "true",
+        "14": "true"
+      },
       "workoutmuscles2": null,
       "workoutmuscles3": null
     },
@@ -18,9 +29,24 @@
       "diet": "cut",
       "workoutsperweek": 6,
       "workoutsplit": "PushPullLegs",
-      "workoutmuscles1": [ "1", "2", "3", "7", "8", "9", "11" ],
-      "workoutmuscles2": [ "4", "5", "6", "10", "12" ],
-      "workoutmuscles3": [ "13", "14", "15" ]
+      "workoutmuscles1": {
+        "1": "true",
+        "2": "true",
+        "3": "true",
+        "7": "true",
+        "8": "true",
+        "9": "true",
+        "11": "true"
+      },
+      "workoutmuscles2": {
+        "4": "true",
+        "5": "true",
+        "6": "true",
+        "10": "true",
+        "12": "true"
+      },
+      "workoutmuscles3":  {
+        "13": "true", "14": "true", "15": "true" }
     },
     "IuZDNxUALdf7Oa3iSIPu1MnF7aJ2": {
       "weight": 65,
@@ -29,8 +55,25 @@
       "diet": "bulk",
       "workoutsperweek": 3,
       "workoutsplit": "UpperLower",
-      "workoutmuscles1": [ "1", "2", "3", "4", "5", "7", "8", "9", "10", "11", "12" ],
-      "workoutmuscles2": [ "6", "13", "14", "15" ],
+      "workoutmuscles1":  {
+        "1": "true",
+        "2": "true",
+        "3": "true",
+        "4": "true",
+        "5": "true",
+        "7": "true",
+        "8": "true",
+        "9": "true",
+        "10": "true",
+        "11": "true",
+        "12": "true"
+      },
+      "workoutmuscles2":  {
+        "6": "true",
+        "13": "true",
+        "14": "true",
+        "15": "true"
+      },
       "workoutmuscles3": null
     },
     "B0x6CcE6i8RbHUVAzugG3WgLx022": {
@@ -40,7 +83,23 @@
       "diet": "maintain",
       "workoutsperweek": 4,
       "workoutsplit": "FullBody",
-      "workoutmuscles1": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15" ],
+      "workoutmuscles1":  {
+        "1": "true",
+        "2": "true",
+        "3": "true",
+        "4": "true",
+        "5": "true",
+        "6": "true",
+        "7": "true",
+        "8": "true",
+        "9": "true",
+        "10": "true",
+        "11": "true",
+        "12": "true",
+        "13": "true",
+        "14": "true",
+        "15": "true"
+      },
       "workoutmuscles2": null,
       "workoutmuscles3": null
     }
