@@ -4,6 +4,7 @@
       "weight": 70,
       "height": 175,
       "age": 25,
+      "diet": "maintain",
       "workoutsperweek": 5,
       "workoutsplit": "FullBody",
       "workoutmuscles1": [ "1", "2", "4", "5", "7", "8", "10", "11", "13", "14" ],
@@ -14,26 +15,34 @@
       "weight": 80,
       "height": 180,
       "age": 20,
+      "diet": "cut",
       "workoutsperweek": 6,
       "workoutsplit": "PushPullLegs",
-      "workoutmuscles1": [ "1", "2", "4", "5", "7", "8", "10", "11", "13", "14" ],
-      "workoutmuscles2": null,
-      "workoutmuscles3": null
+      "workoutmuscles1": [ "1", "2", "3", "7", "8", "9", "11" ],
+      "workoutmuscles2": [ "4", "5", "6", "10", "12" ],
+      "workoutmuscles3": [ "13", "14", "15" ]
     },
     "IuZDNxUALdf7Oa3iSIPu1MnF7aJ2": {
       "weight": 65,
       "height": 162,
       "age": 14,
+      "diet": "bulk",
       "workoutsperweek": 3,
-      "workoutsplit": "Full Body",
-      "workoutmuscles1": [ "1", "2", "4", "5", "7", "8", "10", "11", "13", "14" ],
-      "workoutmuscles2": null,
+      "workoutsplit": "UpperLower",
+      "workoutmuscles1": [ "1", "2", "3", "4", "5", "7", "8", "9", "10", "11", "12" ],
+      "workoutmuscles2": [ "6", "13", "14", "15" ],
       "workoutmuscles3": null
     },
     "B0x6CcE6i8RbHUVAzugG3WgLx022": {
-      "email": "d.d@gmail.com",
-      "username": "d.d",
-      "password": "d12345"
+      "weight": 90,
+      "height": 185,
+      "age": 30,
+      "diet": "maintain",
+      "workoutsperweek": 4,
+      "workoutsplit": "FullBody",
+      "workoutmuscles1": [ "1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "13", "14", "15" ],
+      "workoutmuscles2": null,
+      "workoutmuscles3": null
     }
   },
   "muscles": {
