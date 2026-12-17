@@ -132,10 +132,8 @@
 
 
             <!-- Actions -->
-
-            <VerticalStackLayout Spacing="10">
-
-                <Button Text="Add Muscle"
+            
+            <Button Text="Add Muscle"
             Style="{StaticResource DarkButton}"
             Command="{Binding AddMuscleCommand}" />
 
@@ -155,8 +153,6 @@
             BackgroundColor="#B3261E"
             TextColor="White"
             Clicked="LogoutButton_Clicked" />
-
-            </VerticalStackLayout>
 
         </VerticalStackLayout>
     </ScrollView>

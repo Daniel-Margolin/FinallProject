@@ -4,26 +4,32 @@ using Firebase.Auth.Repository;
 using Firebase.Database;
 using Firebase.Database.Query;
 using FinallProject.Models;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-using AppUser = FinallProject.Models.User; /////
+using AppUser = FinallProject.Models.User;
 
 namespace FinallProject.Services
 {
     public class DataRepository
     {
-        private const string API_KEY = "AIzaSyAtc3OIjUGHm5LtirV2Qb2bomKD5V1U5RA";
+        #region Firebase Configuration
+
+        private const string API_KEY = "AIzaSyAt3C0IjUGH5mLtirV2Qb2bomKD5V1U5RA";
         private const string AUTH_DOMAIN = "muscleupproject-cf885.firebaseapp.com";
         private const string DATABASE_URL = "https://muscleupproject-cf885-default-rtdb.europe-west1.firebasedatabase.app";
 
-        private static readonly DataRepository instance = new DataRepository(); ///
+        #endregion
+
+        #region Singleton
+
+        private static readonly DataRepository instance = new DataRepository();
 
         public static DataRepository Instance
         {
             get { return instance; }
         }
+
+        #endregion
+
+        #region Fields
 
         private FirebaseAuthClient authConnectionClient;
         private FirebaseClient fireBaseConnectionClient;
@@ -31,6 +37,10 @@ namespace FinallProject.Services
         public List<AppUser> users { get; set; } = new List<AppUser>();
 
         public AppUser authUser { get; set; }
+
+        #endregion
+
+        #region Constructor
 
         private DataRepository()
         {
@@ -49,7 +59,7 @@ namespace FinallProject.Services
 
             authConnectionClient = new FirebaseAuthClient(config);
 
-            fireBaseConnectionClient = new FirebaseClient( ////
+            fireBaseConnectionClient = new FirebaseClient(
                 DATABASE_URL,
                 new FirebaseOptions
                 {
@@ -59,6 +69,10 @@ namespace FinallProject.Services
                 });
         }
 
+        #endregion
+
+        #region Firebase User Model
+
         public class FB_User
         {
             public string UserName { get; set; } = string.Empty;
@@ -66,6 +80,10 @@ namespace FinallProject.Services
             public string DateBirth { get; set; } = string.Empty;
             public List<Muscle> Muscles { get; set; } = new List<Muscle>();
         }
+
+        #endregion
+
+        #region Load and Save User Data
 
         private async Task LoadUserDataAsync(string uuid)
         {
@@ -105,6 +123,10 @@ namespace FinallProject.Services
                 .PutAsync(userData);
         }
 
+        #endregion
+
+        #region Saved Login
+
         public async Task<bool> HandlesIfTokenIsSavedAsync()
         {
             try
@@ -126,6 +148,10 @@ namespace FinallProject.Services
                 return false;
             }
         }
+
+        #endregion
+
+        #region Login
 
         public async Task<bool> CheckUserAuthAsync(
             string userNameString,
@@ -187,6 +213,10 @@ namespace FinallProject.Services
             }
         }
 
+        #endregion
+
+        #region Registration
+
         public async Task<bool> RegisterNewUserAsync(
             string userName,
             string email,
@@ -225,6 +255,10 @@ namespace FinallProject.Services
                 return false;
             }
         }
+
+        #endregion
+
+        #region Muscle Management
 
         public async Task<bool> AddMuscleAsync(
             AppUser user,
@@ -314,6 +348,11 @@ namespace FinallProject.Services
                 return false;
             }
         }
+
+        #endregion
+
+        #region Logout
+
         public void Logout()
         {
             authUser = null;
@@ -322,5 +361,7 @@ namespace FinallProject.Services
 
             authConnectionClient.SignOut();
         }
+
+        #endregion
     }
 }
