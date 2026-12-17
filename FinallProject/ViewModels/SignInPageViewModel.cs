@@ -147,6 +147,7 @@ namespace FinallProject.ViewModels
 
         #region Methods
 
+
         private async Task SignIn()
         {
             UserNameError = "";
@@ -210,9 +211,7 @@ namespace FinallProject.ViewModels
             int age = today.Year - birthday.Year;
 
             if (birthday.Date > today.AddYears(-age))
-            {
                 age--;
-            }
 
             if (age < 14)
             {
@@ -220,34 +219,29 @@ namespace FinallProject.ViewModels
                 return;
             }
 
-            // Create the new user.
-
-            User newUser = new User
-            {
-                UserName = username,
-                Email = emailAddress,
-                Password = userPassword,
-                DateBirth = birthday.ToString("yyyy-MM-dd")
-            };
-
-            // Save the user in the repository.
-
-            bool added = await DataRepository.AddUserAsync(newUser);
+            bool added = await DataRepository.Instance.RegisterNewUserAsync(
+                username,
+                emailAddress,
+                userPassword,
+                birthday);
 
             if (!added)
-            {
-                EmailError = "This email is already registered.";
                 return;
-            }
+
+            var user = DataRepository.Instance.authUser;
+
+            if (user == null)
+                return;
 
             await Application.Current.MainPage.DisplayAlert(
                 "Registration Successful",
-                "Your account has been created! You can now log in.",
+                "Your account has been created!",
                 "OK");
 
-            // Return to the existing login page.
-
             await Application.Current.MainPage.Navigation.PopAsync();
+
+            await Application.Current.MainPage.Navigation.PushAsync(
+                new FinallProject.Views.MuscleLibaryPage(user));
         }
 
         private async Task LogIn()

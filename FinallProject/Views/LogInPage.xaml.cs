@@ -1,10 +1,11 @@
+using FinallProject.Services;
 using FinallProject.ViewModels;
 
 namespace FinallProject.Views;
 
 public partial class LogInPage : ContentPage
 {
-    #region Constructor
+    private bool hasCheckedSavedLogin = false;
 
     public LogInPage()
     {
@@ -14,5 +15,22 @@ public partial class LogInPage : ContentPage
         BindingContext = vm;
     }
 
-    #endregion
+    protected override async void OnAppearing()
+    {
+        base.OnAppearing();
+
+        if (hasCheckedSavedLogin)
+            return;
+
+        hasCheckedSavedLogin = true;
+
+        bool loggedIn =
+            await DataRepository.Instance.HandlesIfTokenIsSavedAsync();
+
+        if (loggedIn && DataRepository.Instance.authUser != null)
+        {
+            await Navigation.PushAsync(
+                new MuscleLibaryPage(DataRepository.Instance.authUser));
+        }
+    }
 }

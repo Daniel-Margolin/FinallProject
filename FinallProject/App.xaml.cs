@@ -9,8 +9,6 @@ namespace FinallProject
         {
             InitializeComponent();
 
-            DataRepository.FillFakeData();
-
         }
 
         protected override Window CreateWindow(IActivationState? activationState)

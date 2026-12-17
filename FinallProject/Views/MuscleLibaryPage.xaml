@@ -136,16 +136,25 @@
             <VerticalStackLayout Spacing="10">
 
                 <Button Text="Add Muscle"
-                    Style="{StaticResource DarkButton}"
-                    Command="{Binding AddMuscleCommand}" />
+            Style="{StaticResource DarkButton}"
+            Command="{Binding AddMuscleCommand}" />
+
+                <Button Text="Save Changes"
+            Style="{StaticResource DarkButton}"
+            Command="{Binding SaveChangesCommand}" />
 
                 <Button Text="Delete Selected Muscle"
-                    Style="{StaticResource DeleteButton}"
-                    Command="{Binding DeleteMuscleCommand}" />
+            Style="{StaticResource DeleteButton}"
+            Command="{Binding DeleteMuscleCommand}" />
 
                 <Button Text="Clear Selection"
-                    Style="{StaticResource ClearButton}"
-                    Command="{Binding ClearSelectionCommand}" />
+            Style="{StaticResource ClearButton}"
+            Command="{Binding ClearSelectionCommand}" />
+
+                <Button Text="Logout"
+            BackgroundColor="#B3261E"
+            TextColor="White"
+            Clicked="LogoutButton_Clicked" />
 
             </VerticalStackLayout>
 

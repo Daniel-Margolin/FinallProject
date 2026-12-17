@@ -78,6 +78,7 @@ namespace FinallProject.ViewModels
 
         #region Methods
 
+
         private async Task LogIn()
         {
             EmailError = "";
@@ -102,21 +103,25 @@ namespace FinallProject.ViewModels
                 return;
             }
 
-            // Find the user in the repository.
+            bool loggedIn = await DataRepository.Instance.CheckUserAuthAsync(
+                Email,
+                Password);
 
-            var user = await DataRepository.FindUserAsync(Email, Password);
-
-            if (user == null)
+            if (!loggedIn)
             {
                 PasswordError = "Incorrect email or password.";
                 return;
             }
 
-            // Navigate to the MuscleList page.
+            var user = DataRepository.Instance.authUser;
+
+            if (user == null)
+                return;
 
             await Application.Current.MainPage.Navigation.PushAsync(
                 new FinallProject.Views.MuscleLibaryPage(user));
         }
+
 
         private async Task SignIn()
         {

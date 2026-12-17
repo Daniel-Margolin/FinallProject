@@ -1,4 +1,5 @@
-﻿using FinallProject.Models;
+﻿
+using FinallProject.Models;
 using FinallProject.Services;
 using System.Collections.ObjectModel;
 
@@ -60,6 +61,7 @@ namespace FinallProject.ViewModels
         public Command AddMuscleCommand { get; }
         public Command DeleteMuscleCommand { get; }
         public Command ClearSelectionCommand { get; }
+        public Command SaveChangesCommand { get; }
 
         #endregion
 
@@ -69,13 +71,13 @@ namespace FinallProject.ViewModels
         {
             currentUser = user;
 
-            // Copy the user's List into an ObservableCollection.
-
-            Muscles = new ObservableCollection<Muscle>(currentUser.Muscles);
+            Muscles = new ObservableCollection<Muscle>(
+                currentUser.Muscles ?? new List<Muscle>());
 
             AddMuscleCommand = new Command(async () => await AddMuscle());
             DeleteMuscleCommand = new Command(async () => await DeleteMuscle());
             ClearSelectionCommand = new Command(ClearSelection);
+            SaveChangesCommand = new Command(async () => await SaveChanges());
         }
 
         #endregion
@@ -90,42 +92,51 @@ namespace FinallProject.ViewModels
                 BodyPart = "Arms"
             };
 
-            // Add the muscle to the DataRepository.
+            bool added = await DataRepository.Instance.AddMuscleAsync(
+                currentUser,
+                newMuscle);
 
-            await DataRepository.AddMuscleAsync(currentUser, newMuscle);
-
-            // Add the muscle to the ObservableCollection.
-
-            Muscles.Add(newMuscle);
-
-            SelectedMuscle = newMuscle;
+            if (added)
+            {
+                Muscles.Add(newMuscle);
+                SelectedMuscle = newMuscle;
+            }
         }
 
         private async Task DeleteMuscle()
         {
             if (SelectedMuscle == null)
-            {
                 return;
-            }
-
-            // Save the selected muscle before waiting.
 
             Muscle muscleToDelete = SelectedMuscle;
 
-            // Remove the muscle from the DataRepository.
-
-            bool removed = await DataRepository.RemoveMuscleAsync(
-                currentUser, muscleToDelete);
+            bool removed = await DataRepository.Instance.RemoveMuscleAsync(
+                currentUser,
+                muscleToDelete);
 
             if (removed)
             {
-                // Remove the muscle from the ObservableCollection.
-
                 Muscles.Remove(muscleToDelete);
-
                 SelectedMuscle = null;
             }
         }
+
+        private async Task SaveChanges()
+        {
+            currentUser.Muscles = Muscles.ToList();
+
+            bool updated = await DataRepository.Instance.UpdateMuscleAsync(
+                currentUser);
+
+            if (updated)
+            {
+                await Application.Current.MainPage.DisplayAlert(
+                    "Success",
+                    "Your muscle changes have been saved.",
+                    "OK");
+            }
+        }
+
         private void ClearSelection()
         {
             SelectedMuscle = null;
